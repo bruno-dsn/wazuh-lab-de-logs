@@ -1,0 +1,4 @@
+{"timestamp":"2026-12-20T09:01:22Z","agent":{"name":"PC-01"},"rule":{"level":3},"data":{"win":{"system":{"eventID":"4624","channel":"Security"}}}}
+{"timestamp":"2026-12-20T09:05:12Z","agent":{"name":"PC-02"},"rule":{"level":4},"data":{"win":{"system":{"eventID":"4625","channel":"Security"}}}}
+{"timestamp":"2026-12-20T09:15:10Z","agent":{"name":"PC-01"},"rule":{"level":3},"data":{"win":{"system":{"eventID":"4625","channel":"Security"}}}}
+{"timestamp":"2026-12-20T09:16:01Z","agent":{"name":"PC-01"},"rule":{"level":4},"data":{"win":{"system":{"eventID":"4624","channel":"Security"}}}}
